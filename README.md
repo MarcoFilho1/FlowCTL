@@ -1,6 +1,6 @@
 # FlowCTL in numbers
 
-Updated 2026-12-06 by `scripts/traffic.mjs`. GitHub keeps traffic for 14 days;
+Updated 2026-12-08 by `scripts/traffic.mjs`. GitHub keeps traffic for 14 days;
 this file keeps it from 2026-09-28 on. The site's visitors are in
 Vercel (the project's Analytics tab).
 
@@ -9,8 +9,8 @@ Vercel (the project's Analytics tab).
 |  | Count |
 | --- | --- |
 | Repository views | 107 |
-| Unique visitors, last 14 days (GitHub) | 1 |
-| Clones (plugin installs and updates, CI included) | 2775 |
+| Unique visitors, last 14 days (GitHub) | 0 |
+| Clones (plugin installs and updates, CI included) | 2804 |
 | App downloads (one per `/flowctl init`) | 36 |
 | ↳ macOS | 16 |
 | ↳ Windows | 20 |
@@ -19,14 +19,14 @@ Vercel (the project's Analytics tab).
 
 ## Where visitors came from (last 14 days)
 
-| Site | Views | Unique |
-| --- | --- | --- |
-| github.com | 1 | 1 |
+Nobody yet.
 
 ## Per day
 
 | Day | Views | Unique visitors | Clones |
 | --- | --- | --- | --- |
+| 2026-12-07 | 0 | 0 | 14 |
+| 2026-12-06 | 0 | 0 | 15 |
 | 2026-12-05 | 0 | 0 | 8 |
 | 2026-12-04 | 0 | 0 | 20 |
 | 2026-12-03 | 0 | 0 | 7 |
