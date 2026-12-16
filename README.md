@@ -10,7 +10,7 @@ Vercel (the project's Analytics tab).
 | --- | --- |
 | Repository views | 107 |
 | Unique visitors, last 14 days (GitHub) | 0 |
-| Clones (plugin installs and updates, CI included) | 2853 |
+| Clones (plugin installs and updates, CI included) | 2867 |
 | App downloads (one per `/flowctl init`) | 36 |
 | ↳ macOS | 16 |
 | ↳ Windows | 20 |
@@ -25,6 +25,8 @@ Nobody yet.
 
 | Day | Views | Unique visitors | Clones |
 | --- | --- | --- | --- |
+| 2026-12-15 | 0 | 0 | 5 |
+| 2026-12-14 | 0 | 0 | 9 |
 | 2026-12-13 | 0 | 0 | 6 |
 | 2026-12-12 | 0 | 0 | 4 |
 | 2026-12-11 | 0 | 0 | 15 |
